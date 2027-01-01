@@ -28,3 +28,5 @@ and extract meaningful business insights.
 
 In Progress
 
+## Author
+Manar Adel
